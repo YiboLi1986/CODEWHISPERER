@@ -1,0 +1,32 @@
+{
+    "query": "What is the architecture of the RAGFlow system, and how do its components interact to support retrieval-augmented generation?",
+    "node_ids": [
+        "node_f8853fc9",
+        "node_fad4999c",
+        "node_18a3ceee"
+    ],
+    "call_tree": {
+        "node_f8853fc9": {
+            "code": "    def __init__(\n\n        self,\n\n        query: str,\n\n        answer: str | None = None,\n\n        follow_ups: list[\"DriftAction\"] | None = None,\n\n    ):\n\n        \"\"\"\n\n        Initialize the DriftAction with a query, optional answer, and follow-up actions.\n\n\n\n        Args:\n\n            query (str): The query for the action.\n\n            answer (Optional[str]): The answer to the query, if available.\n\n            follow_ups (Optional[list[DriftAction]]): A list of follow-up actions.\n\n        \"\"\"\n\n        self.query = query\n\n        self.answer: str | None = answer  # Corresponds to an 'intermediate_answer'\n\n        self.score: float | None = None\n\n        self.follow_ups: list[DriftAction] = (\n\n            follow_ups if follow_ups is not None else []\n\n        )\n\n        self.metadata: dict[str, Any] = {\n\n            \"llm_calls\": 0,\n\n            \"prompt_tokens\": 0,\n\n            \"output_tokens\": 0,\n\n        }\n\n\n",
+            "calls": {}
+        },
+        "node_fad4999c": {
+            "code": "    def __init__(\n\n        self,\n\n        embedding_stores: list[BaseVectorStore],\n\n        index_names: list[str],\n\n    ):\n\n        self.embedding_stores = embedding_stores\n\n        self.index_names = index_names\n\n\n",
+            "calls": {}
+        },
+        "node_18a3ceee": {
+            "code": "    def __init__(\n\n        self,\n\n        connection_string: str | None,\n\n        container_name: str,\n\n        encoding: str = \"utf-8\",\n\n        path_prefix: str | None = None,\n\n        storage_account_blob_url: str | None = None,\n\n    ):\n\n        \"\"\"Create a new BlobStorage instance.\"\"\"\n\n        if connection_string:\n\n            self._blob_service_client = BlobServiceClient.from_connection_string(\n\n                connection_string\n\n            )\n\n        else:\n\n            if storage_account_blob_url is None:\n\n                msg = \"Either connection_string or storage_account_blob_url must be provided.\"\n\n                raise ValueError(msg)\n\n\n\n            self._blob_service_client = BlobServiceClient(\n\n                account_url=storage_account_blob_url,\n\n                credential=DefaultAzureCredential(),\n\n            )\n\n        self._encoding = encoding\n\n        self._container_name = container_name\n\n        self._connection_string = connection_string\n\n        self._path_prefix = path_prefix or \"\"\n\n        self._storage_account_blob_url = storage_account_blob_url\n\n        self._storage_account_name = (\n\n            storage_account_blob_url.split(\"//\")[1].split(\".\")[0]\n\n            if storage_account_blob_url\n\n            else None\n\n        )\n\n        log.info(\n\n            \"creating blob storage at container=%s, path=%s\",\n\n            self._container_name,\n\n            self._path_prefix,\n\n        )\n\n        self._create_container()\n\n\n",
+            "calls": {
+                "node_f22617b3": {
+                    "code": "    def _create_container(self) -> None:\n\n        \"\"\"Create the container if it does not exist.\"\"\"\n\n        if not self._container_exists():\n\n            container_name = self._container_name\n\n            container_names = [\n\n                container.name\n\n                for container in self._blob_service_client.list_containers()\n\n            ]\n\n            if container_name not in container_names:\n\n                self._blob_service_client.create_container(container_name)\n\n\n",
+                    "calls": {
+                        "node_4d33a395": {
+                            "code": "    def _container_exists(self) -> bool:\n\n        \"\"\"Check if the container exists.\"\"\"\n\n        container_name = self._container_name\n\n        container_names = [\n\n            container.name for container in self._blob_service_client.list_containers()\n\n        ]\n\n        return container_name in container_names\n\n\n",
+                            "calls": {}
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

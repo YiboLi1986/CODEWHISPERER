@@ -1,0 +1,147 @@
+{
+    "examples": {
+        "files": {
+            "batch_eval.py": {},
+            "copy_llm_cache_to_another_storage.py": {},
+            "generate_query.py": {},
+            "get_all_edges_nx.py": {},
+            "graph_visual_with_html.py": {},
+            "graph_visual_with_neo4j.py": {},
+            "insert_custom_kg.py": {},
+            "lightrag_api_ollama_demo.py": {},
+            "lightrag_api_openai_compatible_demo.py": {},
+            "lightrag_api_oracle_demo.py": {},
+            "lightrag_azure_openai_demo.py": {},
+            "lightrag_bedrock_demo.py": {},
+            "lightrag_gemini_demo.py": {},
+            "lightrag_hf_demo.py": {},
+            "lightrag_llamaindex_direct_demo.py": {},
+            "lightrag_llamaindex_litellm_demo.py": {},
+            "lightrag_lmdeploy_demo.py": {},
+            "lightrag_nvidia_demo.py": {},
+            "lightrag_ollama_age_demo.py": {},
+            "lightrag_ollama_demo.py": {},
+            "lightrag_ollama_gremlin_demo.py": {},
+            "lightrag_ollama_neo4j_milvus_mongo_demo.py": {},
+            "lightrag_openai_compatible_demo.py": {},
+            "lightrag_openai_compatible_demo_embedding_cache.py": {},
+            "lightrag_openai_compatible_stream_demo.py": {},
+            "lightrag_openai_demo.py": {},
+            "lightrag_openai_mongodb_graph_demo.py": {},
+            "lightrag_openai_neo4j_milvus_redis_demo.py": {},
+            "lightrag_oracle_demo.py": {},
+            "lightrag_siliconcloud_demo.py": {},
+            "lightrag_tidb_demo.py": {},
+            "lightrag_zhipu_demo.py": {},
+            "lightrag_zhipu_postgres_demo.py": {},
+            "query_keyword_separation_example.py": {},
+            "test.py": {},
+            "test_chromadb.py": {},
+            "test_faiss.py": {},
+            "test_neo4j.py": {},
+            "test_postgres.py": {},
+            "vram_management_demo.py": {}
+        }
+    },
+    "lightrag": {
+        "api": {
+            "routers": {
+                "files": {
+                    "document_routes.py": {},
+                    "graph_routes.py": {},
+                    "ollama_api.py": {},
+                    "query_routes.py": {},
+                    "__init__.py": {}
+                }
+            },
+            "files": {
+                "auth.py": {},
+                "gunicorn_config.py": {},
+                "lightrag_server.py": {},
+                "run_with_gunicorn.py": {},
+                "utils_api.py": {},
+                "__init__.py": {}
+            }
+        },
+        "kg": {
+            "files": {
+                "age_impl.py": {},
+                "chroma_impl.py": {},
+                "faiss_impl.py": {},
+                "gremlin_impl.py": {},
+                "json_doc_status_impl.py": {},
+                "json_kv_impl.py": {},
+                "milvus_impl.py": {},
+                "mongo_impl.py": {},
+                "nano_vector_db_impl.py": {},
+                "neo4j_impl.py": {},
+                "networkx_impl.py": {},
+                "oracle_impl.py": {},
+                "postgres_impl.py": {},
+                "qdrant_impl.py": {},
+                "redis_impl.py": {},
+                "shared_storage.py": {},
+                "tidb_impl.py": {},
+                "__init__.py": {}
+            }
+        },
+        "llm": {
+            "files": {
+                "azure_openai.py": {},
+                "bedrock.py": {},
+                "hf.py": {},
+                "jina.py": {},
+                "llama_index_impl.py": {},
+                "lmdeploy.py": {},
+                "lollms.py": {},
+                "nvidia_openai.py": {},
+                "ollama.py": {},
+                "openai.py": {},
+                "siliconcloud.py": {},
+                "zhipu.py": {},
+                "__init__.py": {}
+            }
+        },
+        "tools": {
+            "lightrag_visualizer": {
+                "files": {
+                    "graph_visualizer.py": {},
+                    "__init__.py": {}
+                }
+            },
+            "files": {
+                "__init__.py": {}
+            }
+        },
+        "files": {
+            "base.py": {},
+            "exceptions.py": {},
+            "lightrag.py": {},
+            "llm.py": {},
+            "namespace.py": {},
+            "operate.py": {},
+            "prompt.py": {},
+            "types.py": {},
+            "utils.py": {},
+            "__init__.py": {}
+        }
+    },
+    "reproduce": {
+        "files": {
+            "Step_0.py": {},
+            "Step_1.py": {},
+            "Step_1_openai_compatible.py": {},
+            "Step_2.py": {},
+            "Step_3.py": {},
+            "Step_3_openai_compatible.py": {}
+        }
+    },
+    "tests": {
+        "files": {
+            "test_lightrag_ollama_chat.py": {}
+        }
+    },
+    "files": {
+        "setup.py": {}
+    }
+}

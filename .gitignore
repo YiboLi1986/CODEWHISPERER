@@ -1,0 +1,67 @@
+############################
+# Python / Virtual Env
+############################
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+############################
+# OS / Editor
+############################
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+############################
+# Logs / Temp
+############################
+*.log
+logs/
+tmp/
+temp/
+
+############################
+# Environment / Secrets
+############################
+.env
+.env.*
+*.key
+*.pem
+*.token
+
+############################
+# Test / Coverage
+############################
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+
+############################
+# Build / Packaging
+############################
+build/
+dist/
+*.egg-info/
+
+############################
+# Jupyter / Experiments
+############################
+.ipynb_checkpoints/
+*.ipynb
+
+############################
+# Misc
+############################
+*.tmp
+*.bak
+*.cache

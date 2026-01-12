@@ -1,0 +1,766 @@
+{
+    "graphrag": {
+        "api": {
+            "files": {
+                "index.py": {},
+                "prompt_tune.py": {},
+                "query.py": {},
+                "__init__.py": {}
+            }
+        },
+        "cache": {
+            "files": {
+                "factory.py": {},
+                "json_pipeline_cache.py": {},
+                "memory_pipeline_cache.py": {},
+                "noop_pipeline_cache.py": {},
+                "pipeline_cache.py": {},
+                "__init__.py": {}
+            }
+        },
+        "callbacks": {
+            "files": {
+                "blob_workflow_callbacks.py": {},
+                "console_workflow_callbacks.py": {},
+                "file_workflow_callbacks.py": {},
+                "llm_callbacks.py": {},
+                "noop_query_callbacks.py": {},
+                "noop_workflow_callbacks.py": {},
+                "progress_workflow_callbacks.py": {},
+                "query_callbacks.py": {},
+                "reporting.py": {},
+                "workflow_callbacks.py": {},
+                "workflow_callbacks_manager.py": {},
+                "__init__.py": {}
+            }
+        },
+        "cli": {
+            "files": {
+                "index.py": {},
+                "initialize.py": {},
+                "main.py": {},
+                "prompt_tune.py": {},
+                "query.py": {},
+                "__init__.py": {}
+            }
+        },
+        "config": {
+            "models": {
+                "files": {
+                    "basic_search_config.py": {},
+                    "cache_config.py": {},
+                    "chunking_config.py": {},
+                    "cluster_graph_config.py": {},
+                    "community_reports_config.py": {},
+                    "drift_search_config.py": {},
+                    "embed_graph_config.py": {},
+                    "extract_claims_config.py": {},
+                    "extract_graph_config.py": {},
+                    "extract_graph_nlp_config.py": {},
+                    "global_search_config.py": {},
+                    "graph_rag_config.py": {},
+                    "input_config.py": {},
+                    "language_model_config.py": {},
+                    "local_search_config.py": {},
+                    "output_config.py": {},
+                    "prune_graph_config.py": {},
+                    "reporting_config.py": {},
+                    "snapshots_config.py": {},
+                    "summarize_descriptions_config.py": {},
+                    "text_embedding_config.py": {},
+                    "umap_config.py": {},
+                    "vector_store_config.py": {},
+                    "__init__.py": {}
+                }
+            },
+            "files": {
+                "create_graphrag_config.py": {},
+                "defaults.py": {},
+                "embeddings.py": {},
+                "enums.py": {},
+                "environment_reader.py": {},
+                "errors.py": {},
+                "init_content.py": {},
+                "load_config.py": {},
+                "logging.py": {},
+                "read_dotenv.py": {},
+                "__init__.py": {}
+            }
+        },
+        "data_model": {
+            "files": {
+                "community.py": {},
+                "community_report.py": {},
+                "covariate.py": {},
+                "document.py": {},
+                "entity.py": {},
+                "identified.py": {},
+                "named.py": {},
+                "relationship.py": {},
+                "schemas.py": {},
+                "text_unit.py": {},
+                "types.py": {},
+                "__init__.py": {}
+            }
+        },
+        "index": {
+            "input": {
+                "files": {
+                    "csv.py": {},
+                    "factory.py": {},
+                    "json.py": {},
+                    "text.py": {},
+                    "util.py": {},
+                    "__init__.py": {}
+                }
+            },
+            "operations": {
+                "build_noun_graph": {
+                    "np_extractors": {
+                        "files": {
+                            "base.py": {},
+                            "cfg_extractor.py": {},
+                            "factory.py": {},
+                            "np_validator.py": {},
+                            "regex_extractor.py": {},
+                            "resource_loader.py": {},
+                            "stop_words.py": {},
+                            "syntactic_parsing_extractor.py": {},
+                            "__init__.py": {}
+                        }
+                    },
+                    "files": {
+                        "build_noun_graph.py": {},
+                        "__init__.py": {}
+                    }
+                },
+                "chunk_text": {
+                    "files": {
+                        "bootstrap.py": {},
+                        "chunk_text.py": {},
+                        "strategies.py": {},
+                        "typing.py": {},
+                        "__init__.py": {}
+                    }
+                },
+                "embed_graph": {
+                    "files": {
+                        "embed_graph.py": {},
+                        "embed_node2vec.py": {},
+                        "typing.py": {},
+                        "__init__.py": {}
+                    }
+                },
+                "embed_text": {
+                    "strategies": {
+                        "files": {
+                            "mock.py": {},
+                            "openai.py": {},
+                            "typing.py": {},
+                            "__init__.py": {}
+                        }
+                    },
+                    "files": {
+                        "embed_text.py": {},
+                        "__init__.py": {}
+                    }
+                },
+                "extract_covariates": {
+                    "files": {
+                        "claim_extractor.py": {},
+                        "extract_covariates.py": {},
+                        "typing.py": {},
+                        "__init__.py": {}
+                    }
+                },
+                "extract_graph": {
+                    "files": {
+                        "extract_graph.py": {},
+                        "graph_extractor.py": {},
+                        "graph_intelligence_strategy.py": {},
+                        "typing.py": {},
+                        "__init__.py": {}
+                    }
+                },
+                "layout_graph": {
+                    "files": {
+                        "layout_graph.py": {},
+                        "typing.py": {},
+                        "umap.py": {},
+                        "zero.py": {},
+                        "__init__.py": {}
+                    }
+                },
+                "summarize_communities": {
+                    "graph_context": {
+                        "files": {
+                            "context_builder.py": {},
+                            "sort_context.py": {},
+                            "__init__.py": {}
+                        }
+                    },
+                    "text_unit_context": {
+                        "files": {
+                            "context_builder.py": {},
+                            "prep_text_units.py": {},
+                            "sort_context.py": {},
+                            "__init__.py": {}
+                        }
+                    },
+                    "files": {
+                        "build_mixed_context.py": {},
+                        "community_reports_extractor.py": {},
+                        "explode_communities.py": {},
+                        "strategies.py": {},
+                        "summarize_communities.py": {},
+                        "typing.py": {},
+                        "utils.py": {},
+                        "__init__.py": {}
+                    }
+                },
+                "summarize_descriptions": {
+                    "files": {
+                        "description_summary_extractor.py": {},
+                        "graph_intelligence_strategy.py": {},
+                        "summarize_descriptions.py": {},
+                        "typing.py": {},
+                        "__init__.py": {}
+                    }
+                },
+                "files": {
+                    "cluster_graph.py": {},
+                    "compute_degree.py": {},
+                    "compute_edge_combined_degree.py": {},
+                    "create_graph.py": {},
+                    "finalize_community_reports.py": {},
+                    "finalize_entities.py": {},
+                    "finalize_relationships.py": {},
+                    "graph_to_dataframes.py": {},
+                    "prune_graph.py": {},
+                    "snapshot_graphml.py": {},
+                    "__init__.py": {}
+                }
+            },
+            "run": {
+                "files": {
+                    "run_pipeline.py": {},
+                    "utils.py": {},
+                    "__init__.py": {}
+                }
+            },
+            "text_splitting": {
+                "files": {
+                    "check_token_limit.py": {},
+                    "text_splitting.py": {},
+                    "__init__.py": {}
+                }
+            },
+            "typing": {
+                "files": {
+                    "context.py": {},
+                    "error_handler.py": {},
+                    "pipeline.py": {},
+                    "pipeline_run_result.py": {},
+                    "state.py": {},
+                    "stats.py": {},
+                    "workflow.py": {},
+                    "__init__.py": {}
+                }
+            },
+            "update": {
+                "files": {
+                    "communities.py": {},
+                    "entities.py": {},
+                    "incremental_index.py": {},
+                    "relationships.py": {},
+                    "__init__.py": {}
+                }
+            },
+            "utils": {
+                "files": {
+                    "dataframes.py": {},
+                    "derive_from_rows.py": {},
+                    "dicts.py": {},
+                    "hashing.py": {},
+                    "is_null.py": {},
+                    "rate_limiter.py": {},
+                    "stable_lcc.py": {},
+                    "string.py": {},
+                    "tokens.py": {},
+                    "uuid.py": {},
+                    "__init__.py": {}
+                }
+            },
+            "workflows": {
+                "files": {
+                    "create_base_text_units.py": {},
+                    "create_communities.py": {},
+                    "create_community_reports.py": {},
+                    "create_community_reports_text.py": {},
+                    "create_final_documents.py": {},
+                    "create_final_text_units.py": {},
+                    "extract_covariates.py": {},
+                    "extract_graph.py": {},
+                    "extract_graph_nlp.py": {},
+                    "factory.py": {},
+                    "finalize_graph.py": {},
+                    "generate_text_embeddings.py": {},
+                    "prune_graph.py": {},
+                    "__init__.py": {}
+                }
+            },
+            "files": {
+                "validate_config.py": {},
+                "__init__.py": {}
+            }
+        },
+        "language_model": {
+            "cache": {
+                "files": {
+                    "base.py": {},
+                    "__init__.py": {}
+                }
+            },
+            "events": {
+                "files": {
+                    "base.py": {},
+                    "__init__.py": {}
+                }
+            },
+            "protocol": {
+                "files": {
+                    "base.py": {},
+                    "__init__.py": {}
+                }
+            },
+            "providers": {
+                "fnllm": {
+                    "files": {
+                        "cache.py": {},
+                        "events.py": {},
+                        "models.py": {},
+                        "utils.py": {},
+                        "__init__.py": {}
+                    }
+                },
+                "files": {
+                    "__init__.py": {}
+                }
+            },
+            "response": {
+                "files": {
+                    "base.py": {},
+                    "__init__.py": {}
+                }
+            },
+            "files": {
+                "factory.py": {},
+                "manager.py": {},
+                "__init__.py": {}
+            }
+        },
+        "logger": {
+            "files": {
+                "base.py": {},
+                "console.py": {},
+                "factory.py": {},
+                "null_progress.py": {},
+                "print_progress.py": {},
+                "progress.py": {},
+                "rich_progress.py": {},
+                "types.py": {},
+                "__init__.py": {}
+            }
+        },
+        "prompts": {
+            "index": {
+                "files": {
+                    "community_report.py": {},
+                    "community_report_text_units.py": {},
+                    "extract_claims.py": {},
+                    "extract_graph.py": {},
+                    "summarize_descriptions.py": {},
+                    "__init__.py": {}
+                }
+            },
+            "query": {
+                "files": {
+                    "basic_search_system_prompt.py": {},
+                    "drift_search_system_prompt.py": {},
+                    "global_search_knowledge_system_prompt.py": {},
+                    "global_search_map_system_prompt.py": {},
+                    "global_search_reduce_system_prompt.py": {},
+                    "local_search_system_prompt.py": {},
+                    "question_gen_system_prompt.py": {},
+                    "__init__.py": {}
+                }
+            },
+            "files": {
+                "__init__.py": {}
+            }
+        },
+        "prompt_tune": {
+            "generator": {
+                "files": {
+                    "community_reporter_role.py": {},
+                    "community_report_rating.py": {},
+                    "community_report_summarization.py": {},
+                    "domain.py": {},
+                    "entity_relationship.py": {},
+                    "entity_summarization_prompt.py": {},
+                    "entity_types.py": {},
+                    "extract_graph_prompt.py": {},
+                    "language.py": {},
+                    "persona.py": {},
+                    "__init__.py": {}
+                }
+            },
+            "loader": {
+                "files": {
+                    "input.py": {},
+                    "__init__.py": {}
+                }
+            },
+            "prompt": {
+                "files": {
+                    "community_reporter_role.py": {},
+                    "community_report_rating.py": {},
+                    "domain.py": {},
+                    "entity_relationship.py": {},
+                    "entity_types.py": {},
+                    "language.py": {},
+                    "persona.py": {},
+                    "__init__.py": {}
+                }
+            },
+            "template": {
+                "files": {
+                    "community_report_summarization.py": {},
+                    "entity_summarization.py": {},
+                    "extract_graph.py": {},
+                    "__init__.py": {}
+                }
+            },
+            "files": {
+                "defaults.py": {},
+                "types.py": {},
+                "__init__.py": {}
+            }
+        },
+        "query": {
+            "context_builder": {
+                "files": {
+                    "builders.py": {},
+                    "community_context.py": {},
+                    "conversation_history.py": {},
+                    "dynamic_community_selection.py": {},
+                    "entity_extraction.py": {},
+                    "local_context.py": {},
+                    "rate_prompt.py": {},
+                    "rate_relevancy.py": {},
+                    "source_context.py": {},
+                    "__init__.py": {}
+                }
+            },
+            "input": {
+                "loaders": {
+                    "files": {
+                        "dfs.py": {},
+                        "utils.py": {},
+                        "__init__.py": {}
+                    }
+                },
+                "retrieval": {
+                    "files": {
+                        "community_reports.py": {},
+                        "covariates.py": {},
+                        "entities.py": {},
+                        "relationships.py": {},
+                        "text_units.py": {},
+                        "__init__.py": {}
+                    }
+                },
+                "files": {
+                    "__init__.py": {}
+                }
+            },
+            "llm": {
+                "files": {
+                    "text_utils.py": {},
+                    "__init__.py": {}
+                }
+            },
+            "question_gen": {
+                "files": {
+                    "base.py": {},
+                    "local_gen.py": {},
+                    "__init__.py": {}
+                }
+            },
+            "structured_search": {
+                "basic_search": {
+                    "files": {
+                        "basic_context.py": {},
+                        "search.py": {},
+                        "__init__.py": {}
+                    }
+                },
+                "drift_search": {
+                    "files": {
+                        "action.py": {},
+                        "drift_context.py": {},
+                        "primer.py": {},
+                        "search.py": {},
+                        "state.py": {},
+                        "__init__.py": {}
+                    }
+                },
+                "global_search": {
+                    "files": {
+                        "community_context.py": {},
+                        "search.py": {},
+                        "__init__.py": {}
+                    }
+                },
+                "local_search": {
+                    "files": {
+                        "mixed_context.py": {},
+                        "search.py": {},
+                        "__init__.py": {}
+                    }
+                },
+                "files": {
+                    "base.py": {},
+                    "__init__.py": {}
+                }
+            },
+            "files": {
+                "factory.py": {},
+                "indexer_adapters.py": {},
+                "__init__.py": {}
+            }
+        },
+        "storage": {
+            "files": {
+                "blob_pipeline_storage.py": {},
+                "cosmosdb_pipeline_storage.py": {},
+                "factory.py": {},
+                "file_pipeline_storage.py": {},
+                "memory_pipeline_storage.py": {},
+                "pipeline_storage.py": {},
+                "__init__.py": {}
+            }
+        },
+        "utils": {
+            "files": {
+                "api.py": {},
+                "cli.py": {},
+                "storage.py": {},
+                "__init__.py": {}
+            }
+        },
+        "vector_stores": {
+            "files": {
+                "azure_ai_search.py": {},
+                "base.py": {},
+                "cosmosdb.py": {},
+                "factory.py": {},
+                "lancedb.py": {},
+                "__init__.py": {}
+            }
+        },
+        "files": {
+            "__init__.py": {},
+            "__main__.py": {}
+        }
+    },
+    "tests": {
+        "integration": {
+            "language_model": {
+                "files": {
+                    "test_factory.py": {},
+                    "__init__.py": {}
+                }
+            },
+            "storage": {
+                "files": {
+                    "test_blob_pipeline_storage.py": {},
+                    "test_cosmosdb_storage.py": {},
+                    "test_factory.py": {},
+                    "test_file_pipeline_storage.py": {},
+                    "__init__.py": {}
+                }
+            },
+            "files": {
+                "__init__.py": {}
+            }
+        },
+        "notebook": {
+            "files": {
+                "test_notebooks.py": {},
+                "__init__.py": {}
+            }
+        },
+        "smoke": {
+            "files": {
+                "test_fixtures.py": {},
+                "__init__.py": {}
+            }
+        },
+        "unit": {
+            "config": {
+                "files": {
+                    "test_config.py": {},
+                    "utils.py": {},
+                    "__init__.py": {}
+                }
+            },
+            "indexing": {
+                "cache": {
+                    "files": {
+                        "test_file_pipeline_cache.py": {},
+                        "__init__.py": {}
+                    }
+                },
+                "graph": {
+                    "extractors": {
+                        "community_reports": {
+                            "files": {
+                                "test_sort_context.py": {},
+                                "__init__.py": {}
+                            }
+                        },
+                        "files": {
+                            "__init__.py": {}
+                        }
+                    },
+                    "utils": {
+                        "files": {
+                            "test_stable_lcc.py": {},
+                            "__init__.py": {}
+                        }
+                    },
+                    "files": {
+                        "__init__.py": {}
+                    }
+                },
+                "input": {
+                    "files": {
+                        "test_csv_loader.py": {},
+                        "test_json_loader.py": {},
+                        "test_txt_loader.py": {},
+                        "__init__.py": {}
+                    }
+                },
+                "operations": {
+                    "chunk_text": {
+                        "files": {
+                            "test_chunk_text.py": {},
+                            "test_strategies.py": {},
+                            "__init__.py": {}
+                        }
+                    },
+                    "files": {
+                        "__init__.py": {}
+                    }
+                },
+                "text_splitting": {
+                    "files": {
+                        "test_text_splitting.py": {},
+                        "__init__.py": {}
+                    }
+                },
+                "verbs": {
+                    "entities": {
+                        "extraction": {
+                            "strategies": {
+                                "graph_intelligence": {
+                                    "files": {
+                                        "test_gi_entity_extraction.py": {},
+                                        "__init__.py": {}
+                                    }
+                                },
+                                "files": {
+                                    "__init__.py": {}
+                                }
+                            },
+                            "files": {
+                                "__init__.py": {}
+                            }
+                        },
+                        "files": {
+                            "__init__.py": {}
+                        }
+                    },
+                    "helpers": {
+                        "files": {
+                            "mock_llm.py": {},
+                            "__init__.py": {}
+                        }
+                    },
+                    "files": {
+                        "__init__.py": {}
+                    }
+                },
+                "files": {
+                    "test_init_content.py": {},
+                    "__init__.py": {}
+                }
+            },
+            "query": {
+                "context_builder": {
+                    "files": {
+                        "test_entity_extraction.py": {},
+                        "__init__.py": {}
+                    }
+                },
+                "input": {
+                    "retrieval": {
+                        "files": {
+                            "test_entities.py": {},
+                            "__init__.py": {}
+                        }
+                    },
+                    "files": {
+                        "__init__.py": {}
+                    }
+                },
+                "files": {
+                    "__init__.py": {}
+                }
+            },
+            "utils": {
+                "files": {
+                    "test_embeddings.py": {},
+                    "__init__.py": {}
+                }
+            },
+            "files": {
+                "__init__.py": {}
+            }
+        },
+        "verbs": {
+            "files": {
+                "test_create_base_text_units.py": {},
+                "test_create_communities.py": {},
+                "test_create_community_reports.py": {},
+                "test_create_final_documents.py": {},
+                "test_create_final_text_units.py": {},
+                "test_extract_covariates.py": {},
+                "test_extract_graph.py": {},
+                "test_extract_graph_nlp.py": {},
+                "test_finalize_graph.py": {},
+                "test_generate_text_embeddings.py": {},
+                "test_pipeline_state.py": {},
+                "test_prune_graph.py": {},
+                "util.py": {},
+                "__init__.py": {}
+            }
+        },
+        "files": {
+            "conftest.py": {},
+            "mock_provider.py": {},
+            "__init__.py": {}
+        }
+    }
+}

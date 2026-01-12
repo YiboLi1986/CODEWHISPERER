@@ -1,0 +1,21 @@
+I would like a detailed explanation of the following technical question based on the related code structure and logic.
+
+Question:
+{query}
+
+Below is the retrieved code, which may include:
+- Direct matches to the query
+- Related functions that are called within or across these matches
+- Potentially incomplete logic due to missing nodes in the codebase
+
+Code Snippet:
+{code_snippet}
+
+Please analyze the code carefully and answer the question with the following guidelines:
+- Focus on the actual logic and execution flow in the code.
+- Identify which parts of the code are most relevant and explain why.
+- Walk through the steps in the code to show how the system works in context.
+- If there are algorithmic ideas present (e.g., optimization, retrieval, ranking, encoding), describe them clearly and explain how they work.
+- If some logic is missing or indirect, you may hypothesize, but make it clear that it's a reasoned guess.
+
+Your explanation should help me deeply understand how the code addresses the question, especially from a functional and algorithmic perspective.

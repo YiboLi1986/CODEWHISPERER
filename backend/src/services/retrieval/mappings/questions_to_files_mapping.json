@@ -1,0 +1,85 @@
+{
+    "What is the architecture of the RAGFlow system, and how do its components interact to support retrieval-augmented generation?": [
+        {
+            "node_f8853fc9": "graphrag\\query\\structured_search\\drift_search\\action.py\\DriftAction.__init__"
+        },
+        {
+            "node_fad4999c": "graphrag\\utils\\api.py\\MultiVectorStore.__init__"
+        },
+        {
+            "node_18a3ceee": "graphrag\\storage\\blob_pipeline_storage.py\\BlobPipelineStorage.__init__"
+        }
+    ],
+    "How does the system handle different data formats, and what strategies are employed for data chunking and processing?": [
+        {
+            "node_8087c78f": "graphrag\\index\\operations\\chunk_text\\chunk_text.py\\chunk_text"
+        },
+        {
+            "node_8cc2cc7c": "graphrag\\utils\\api.py\\reformat_context_data"
+        }
+    ],
+    "What algorithms are used for similarity search in the MultiVectorStore, and how do they improve retrieval accuracy?": [
+        {
+            "node_b106a3af": "graphrag\\utils\\api.py\\MultiVectorStore.similarity_search_by_text"
+        },
+        {
+            "node_c46d04df": "graphrag\\utils\\api.py\\MultiVectorStore.similarity_search_by_vector"
+        }
+    ],
+    "How does the system reduce hallucinations in generated responses, and what role do citations play in this process?": [
+        {
+            "node_44d0b4e8": "graphrag\\index\\operations\\summarize_descriptions\\description_summary_extractor.py\\SummarizeExtractor._summarize_descriptions_with_llm"
+        },
+        {
+            "node_36c69da1": "graphrag\\index\\operations\\summarize_descriptions\\summarize_descriptions.py\\summarize_descriptions"
+        }
+    ],
+    "What is the purpose of the DRIFT search context builder, and how does it enhance the search capabilities of the system?": [
+        {
+            "node_97a0758d": "graphrag\\query\\structured_search\\drift_search\\drift_context.py\\DRIFTSearchContextBuilder.__init__"
+        },
+        {
+            "node_4e9aca1e": "graphrag\\query\\structured_search\\drift_search\\drift_context.py\\DRIFTSearchContextBuilder.build_context"
+        }
+    ],
+    "How does the system implement knowledge graph extraction, and what optimizations have been made in recent updates?": [
+        {
+            "node_9e549ee7": "graphrag\\index\\operations\\summarize_communities\\explode_communities.py\\explode_communities"
+        },
+        {
+            "node_3f5fda42": "graphrag\\config\\errors.py\\AzureApiBaseMissingError.__init__"
+        }
+    ],
+    "What are the key components of the embedding models used in RAGFlow, and how are they configured?": [
+        {
+            "node_a6720394": "graphrag\\utils\\api.py\\get_embedding_store"
+        },
+        {
+            "node_5daff56b": "graphrag\\config\\models\\language_model_config.py\\LanguageModelConfig._validate_azure_settings"
+        }
+    ],
+    "How does the system manage different storage backends, and what are the implications for performance and scalability?": [
+        {
+            "node_cc7e504a": "graphrag\\storage\\cosmosdb_pipeline_storage.py\\CosmosDBPipelineStorage.__init__"
+        },
+        {
+            "node_5e5057ac": "graphrag\\storage\\memory_pipeline_storage.py\\MemoryPipelineStorage.__init__"
+        }
+    ],
+    "What strategies are employed for document layout analysis, and how do they contribute to the overall functionality of the system?": [
+        {
+            "node_21b1bff0": "graphrag\\index\\operations\\layout_graph\\layout_graph.py\\_run_layout"
+        },
+        {
+            "node_5e132549": "graphrag\\index\\operations\\layout_graph\\layout_graph.py\\layout_graph"
+        }
+    ],
+    "How does the system ensure the integrity and validity of the data being processed, particularly in the context of entity extraction?": [
+        {
+            "node_5b4b51dd": "graphrag\\callbacks\\workflow_callbacks_manager.py\\WorkflowCallbacksManager.__init__"
+        },
+        {
+            "node_8f841ae6": "graphrag\\storage\\file_pipeline_storage.py\\FilePipelineStorage.set"
+        }
+    ]
+}

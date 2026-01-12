@@ -1,0 +1,8 @@
+Please analyze the provided file content and respond to the user's inquiry. 
+Break down the content into meaningful sections that directly address the focus of the inquiry.
+
+User Inquiry: 
+{user_inquiry}
+
+File Content: 
+{file_content}

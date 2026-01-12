@@ -1,0 +1,8 @@
+Analyze the following code and provide a concise summary of its purpose and key functionalities.
+Your response must be strictly limited to four sentences or fewer and should not include any unrelated details.
+
+File Content:
+{file_content}
+
+User Inquiry:
+{user_inquiry}

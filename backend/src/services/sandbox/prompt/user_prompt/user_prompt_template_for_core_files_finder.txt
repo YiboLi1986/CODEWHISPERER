@@ -1,0 +1,7 @@
+You are an expert software engineer and software architect. 
+Your task is to analyze the provided structure under the name called Graph extractor that contain core algorithm implementations regarding the GraphRAG projects.
+Do not include anything liks configuration or setup, only output the summary of critical step of how the algorithm works you believe are the most relative in the structure.
+Do not include any explanations, headers, or additional text.
+
+This is a file code:
+{repo_text}

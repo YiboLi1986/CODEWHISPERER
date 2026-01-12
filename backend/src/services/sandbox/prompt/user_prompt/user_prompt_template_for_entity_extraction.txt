@@ -1,0 +1,60 @@
+### Segmentation Guidelines:
+1. **Structural Indicators**:
+   - Use structural cues like indentation, brackets `{}`, parentheses `()`, semicolons `;`, and empty lines to identify logical boundaries.
+   - Respect nested structures and ensure child blocks (e.g., methods within a class) are grouped under their parent.
+   - Account for multi-line constructs, such as chained calls, long conditionals, or complex lambda expressions.
+
+2. **Language-Specific Constructs**:
+   - Identify the programming language, if possible, and use its syntax and conventions to guide the segmentation.
+   - Include language-specific elements (e.g., Python decorators, Java annotations, or SQL queries) as part of the related block and explain their roles.
+
+3. **Semantic Context**:
+   - Infer logical boundaries using programming logic and patterns, even if the code is unformatted or unconventional.
+   - Highlight assumptions when segmenting ambiguous or poorly formatted code.
+
+4. **Comments and Annotations**:
+   - Consider both inline comments and block comments to guide segmentation.
+   - For non-English comments or annotations, provide a summary or translation (if necessary).
+
+5. **External and Inline Dependencies**:
+   - Highlight and describe external libraries, files, or inline dependencies (e.g., embedded SQL, HTML, or configuration data).
+   - Account for cross-file or module relationships, if context is provided.
+
+6. **Handling Syntax Errors**:
+   - For incomplete or erroneous code, highlight issues and attempt to infer the intended structure or logic.
+
+7. **Dynamic or Multi-Language Code**:
+   - Provide best-effort segmentation for dynamically generated structures or multi-language code (e.g., HTML with embedded JavaScript).
+
+8. **Special Cases**:
+   - If the code contains domain-specific constructs (e.g., DSLs), macros, or templates, attempt to identify their purpose and role in the larger structure.
+
+### Output Requirements
+Provide the segmentation result in a standardized JSON format. Each segmented block should include the following fields:
+
+block_id (string): A unique identifier for the block (e.g., "Block 1", "Block 2").
+code (string): The exact code contained in the block, preserving its original formatting.
+description (string): A detailed explanation of the block’s functionality or purpose.
+dependencies (list of strings): External or internal elements the block relies on. If none, leave as an empty list.
+notes (string, optional): Additional comments, such as inferred logic, assumptions, or errors in the code.
+
+### Example Output Format:
+[
+  {
+    "block_id": "Block 1",
+    "code": "class MyClass:\n    def method1(self):\n        print(\"Hello\")",
+    "description": "This block defines a class `MyClass` with a single method `method1`, which prints 'Hello' to the console.",
+    "dependencies": [],
+    "notes": "No external dependencies."
+  },
+  {
+    "block_id": "Block 2",
+    "code": "if __name__ == \"__main__\":\n    my_instance = MyClass()\n    my_instance.method1()",
+    "description": "This block contains the script entry point, creating an instance of `MyClass` and calling its `method1` method.",
+    "dependencies": ["MyClass"],
+    "notes": "Runs only when the script is executed directly."
+  }
+]
+
+### Code to Segment:
+{file_content}

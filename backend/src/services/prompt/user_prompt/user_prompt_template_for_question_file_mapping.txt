@@ -1,0 +1,25 @@
+Given the following information about a GitHub repository:
+
+A summary of its README file:
+{readme_summary}
+
+A nodes_data JSON object containing all Python source file paths and function names in the repository, where each key is a node id and the value is the exact file path and function name:
+{nodes_data}
+
+Your task is to generate up to 10 insightful, technically valuable questions that help uncover the core logic, algorithms, architectural decisions, or implementation details of the project.
+
+For each question, return one or more exact matches from the provided nodes_data:
+- Each key should be a clear, specific, technically focused question (string).
+- Each value must be a list of one or more exact records from nodes_data.
+- Each record must be a dictionary with a node id as the key and the corresponding full file path string as the value — exactly as it appears in nodes_data.
+- If multiple records match a question, return them all in the list.
+
+Constraints:
+- Do not hallucinate file paths or function names.
+- Only use exact node-path pairs from nodes_data.
+- Do not include any explanation, markdown, headings, or extra text.
+
+Output strictly as a valid JSON object:
+- Use double quotes for all keys and strings.
+- No trailing commas.
+- Ensure the result can be parsed by `json.loads()` without modification.

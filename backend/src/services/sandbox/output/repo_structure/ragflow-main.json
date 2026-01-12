@@ -1,0 +1,398 @@
+{
+    "agent": {
+        "component": {
+            "files": {
+                "akshare.py": {},
+                "answer.py": {},
+                "arxiv.py": {},
+                "baidu.py": {},
+                "baidufanyi.py": {},
+                "base.py": {},
+                "begin.py": {},
+                "bing.py": {},
+                "categorize.py": {},
+                "concentrator.py": {},
+                "crawler.py": {},
+                "deepl.py": {},
+                "duckduckgo.py": {},
+                "email.py": {},
+                "exesql.py": {},
+                "generate.py": {},
+                "github.py": {},
+                "google.py": {},
+                "googlescholar.py": {},
+                "invoke.py": {},
+                "iteration.py": {},
+                "iterationitem.py": {},
+                "jin10.py": {},
+                "keyword.py": {},
+                "message.py": {},
+                "pubmed.py": {},
+                "qweather.py": {},
+                "relevant.py": {},
+                "retrieval.py": {},
+                "rewrite.py": {},
+                "switch.py": {},
+                "template.py": {},
+                "tushare.py": {},
+                "wencai.py": {},
+                "wikipedia.py": {},
+                "yahoofinance.py": {},
+                "__init__.py": {}
+            }
+        },
+        "test": {
+            "files": {
+                "client.py": {}
+            }
+        },
+        "files": {
+            "canvas.py": {},
+            "settings.py": {},
+            "__init__.py": {}
+        }
+    },
+    "agentic_reasoning": {
+        "files": {
+            "deep_research.py": {},
+            "prompts.py": {},
+            "__init__.py": {}
+        }
+    },
+    "api": {
+        "apps": {
+            "sdk": {
+                "files": {
+                    "agent.py": {},
+                    "chat.py": {},
+                    "dataset.py": {},
+                    "dify_retrieval.py": {},
+                    "doc.py": {},
+                    "session.py": {}
+                }
+            },
+            "files": {
+                "api_app.py": {},
+                "canvas_app.py": {},
+                "chunk_app.py": {},
+                "conversation_app.py": {},
+                "dialog_app.py": {},
+                "document_app.py": {},
+                "file2document_app.py": {},
+                "file_app.py": {},
+                "kb_app.py": {},
+                "llm_app.py": {},
+                "system_app.py": {},
+                "tenant_app.py": {},
+                "user_app.py": {},
+                "__init__.py": {}
+            }
+        },
+        "db": {
+            "services": {
+                "files": {
+                    "api_service.py": {},
+                    "canvas_service.py": {},
+                    "common_service.py": {},
+                    "conversation_service.py": {},
+                    "dialog_service.py": {},
+                    "document_service.py": {},
+                    "file2document_service.py": {},
+                    "file_service.py": {},
+                    "knowledgebase_service.py": {},
+                    "llm_service.py": {},
+                    "task_service.py": {},
+                    "user_service.py": {},
+                    "__init__.py": {}
+                }
+            },
+            "files": {
+                "db_models.py": {},
+                "db_utils.py": {},
+                "init_data.py": {},
+                "reload_config_base.py": {},
+                "runtime_config.py": {},
+                "__init__.py": {}
+            }
+        },
+        "utils": {
+            "files": {
+                "api_utils.py": {},
+                "commands.py": {},
+                "file_utils.py": {},
+                "log_utils.py": {},
+                "t_crypt.py": {},
+                "web_utils.py": {},
+                "__init__.py": {}
+            }
+        },
+        "files": {
+            "constants.py": {},
+            "ragflow_server.py": {},
+            "settings.py": {},
+            "validation.py": {},
+            "versions.py": {},
+            "__init__.py": {}
+        }
+    },
+    "deepdoc": {
+        "parser": {
+            "resume": {
+                "entities": {
+                    "files": {
+                        "corporations.py": {},
+                        "degrees.py": {},
+                        "industries.py": {},
+                        "regions.py": {},
+                        "schools.py": {},
+                        "__init__.py": {}
+                    }
+                },
+                "files": {
+                    "step_one.py": {},
+                    "step_two.py": {},
+                    "__init__.py": {}
+                }
+            },
+            "files": {
+                "docx_parser.py": {},
+                "excel_parser.py": {},
+                "html_parser.py": {},
+                "json_parser.py": {},
+                "markdown_parser.py": {},
+                "pdf_parser.py": {},
+                "ppt_parser.py": {},
+                "txt_parser.py": {},
+                "utils.py": {},
+                "__init__.py": {}
+            }
+        },
+        "vision": {
+            "files": {
+                "layout_recognizer.py": {},
+                "ocr.py": {},
+                "operators.py": {},
+                "postprocess.py": {},
+                "recognizer.py": {},
+                "seeit.py": {},
+                "table_structure_recognizer.py": {},
+                "t_ocr.py": {},
+                "t_recognizer.py": {},
+                "__init__.py": {}
+            }
+        },
+        "files": {
+            "__init__.py": {}
+        }
+    },
+    "example": {
+        "sdk": {
+            "files": {
+                "dataset_example.py": {}
+            }
+        }
+    },
+    "graphrag": {
+        "general": {
+            "files": {
+                "community_reports_extractor.py": {},
+                "community_report_prompt.py": {},
+                "entity_embedding.py": {},
+                "extractor.py": {},
+                "graph_extractor.py": {},
+                "graph_prompt.py": {},
+                "index.py": {},
+                "leiden.py": {},
+                "mind_map_extractor.py": {},
+                "mind_map_prompt.py": {},
+                "smoke.py": {},
+                "__init__.py": {}
+            }
+        },
+        "light": {
+            "files": {
+                "graph_extractor.py": {},
+                "graph_prompt.py": {},
+                "smoke.py": {},
+                "__init__.py": {}
+            }
+        },
+        "files": {
+            "entity_resolution.py": {},
+            "entity_resolution_prompt.py": {},
+            "query_analyze_prompt.py": {},
+            "search.py": {},
+            "utils.py": {},
+            "__init__.py": {}
+        }
+    },
+    "intergrations": {
+        "chatgpt-on-wechat": {
+            "plugins": {
+                "files": {
+                    "ragflow_chat.py": {},
+                    "__init__.py": {}
+                }
+            }
+        }
+    },
+    "rag": {
+        "app": {
+            "files": {
+                "audio.py": {},
+                "book.py": {},
+                "email.py": {},
+                "laws.py": {},
+                "manual.py": {},
+                "naive.py": {},
+                "one.py": {},
+                "paper.py": {},
+                "picture.py": {},
+                "presentation.py": {},
+                "qa.py": {},
+                "resume.py": {},
+                "table.py": {},
+                "tag.py": {},
+                "__init__.py": {}
+            }
+        },
+        "llm": {
+            "files": {
+                "chat_model.py": {},
+                "cv_model.py": {},
+                "embedding_model.py": {},
+                "rerank_model.py": {},
+                "sequence2txt_model.py": {},
+                "tts_model.py": {},
+                "__init__.py": {}
+            }
+        },
+        "nlp": {
+            "files": {
+                "query.py": {},
+                "rag_tokenizer.py": {},
+                "search.py": {},
+                "surname.py": {},
+                "synonym.py": {},
+                "term_weight.py": {},
+                "__init__.py": {}
+            }
+        },
+        "svr": {
+            "files": {
+                "cache_file_svr.py": {},
+                "discord_svr.py": {},
+                "jina_server.py": {},
+                "task_executor.py": {}
+            }
+        },
+        "utils": {
+            "files": {
+                "azure_sas_conn.py": {},
+                "azure_spn_conn.py": {},
+                "doc_store_conn.py": {},
+                "es_conn.py": {},
+                "infinity_conn.py": {},
+                "minio_conn.py": {},
+                "oss_conn.py": {},
+                "redis_conn.py": {},
+                "s3_conn.py": {},
+                "storage_factory.py": {},
+                "tavily_conn.py": {},
+                "__init__.py": {}
+            }
+        },
+        "files": {
+            "benchmark.py": {},
+            "prompts.py": {},
+            "raptor.py": {},
+            "settings.py": {},
+            "__init__.py": {}
+        }
+    },
+    "sdk": {
+        "python": {
+            "ragflow_sdk": {
+                "modules": {
+                    "files": {
+                        "agent.py": {},
+                        "base.py": {},
+                        "chat.py": {},
+                        "chunk.py": {},
+                        "dataset.py": {},
+                        "document.py": {},
+                        "session.py": {},
+                        "__init__.py": {}
+                    }
+                },
+                "files": {
+                    "ragflow.py": {},
+                    "__init__.py": {}
+                }
+            },
+            "test": {
+                "libs": {
+                    "utils": {
+                        "files": {
+                            "file_utils.py": {},
+                            "__init__.py": {}
+                        }
+                    },
+                    "files": {
+                        "auth.py": {},
+                        "__init__.py": {}
+                    }
+                },
+                "test_frontend_api": {
+                    "files": {
+                        "common.py": {},
+                        "get_email.py": {},
+                        "test_chunk.py": {},
+                        "test_dataset.py": {}
+                    }
+                },
+                "test_http_api": {
+                    "test_dataset_mangement": {
+                        "files": {
+                            "test_create_dataset.py": {},
+                            "test_delete_dataset.py": {},
+                            "test_list_dataset.py": {},
+                            "test_update_dataset.py": {}
+                        }
+                    },
+                    "test_file_management_within_dataset": {
+                        "files": {
+                            "test_download_document.py": {},
+                            "test_upload_documents.py": {}
+                        }
+                    },
+                    "files": {
+                        "common.py": {},
+                        "conftest.py": {}
+                    }
+                },
+                "test_sdk_api": {
+                    "files": {
+                        "common.py": {},
+                        "get_email.py": {},
+                        "t_agent.py": {},
+                        "t_chat.py": {},
+                        "t_chunk.py": {},
+                        "t_dataset.py": {},
+                        "t_document.py": {},
+                        "t_session.py": {}
+                    }
+                },
+                "files": {
+                    "conftest.py": {}
+                }
+            },
+            "files": {
+                "hello_ragflow.py": {}
+            }
+        }
+    },
+    "files": {
+        "download_deps.py": {}
+    }
+}
